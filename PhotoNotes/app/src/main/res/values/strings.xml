@@ -1,0 +1,8 @@
+<resources>
+<string name="app_name">Photo Notes</string><string name="search">Search notes or labels</string>
+<string name="all">All</string><string name="trash">Trash</string><string name="add_photo">Add photo</string>
+<string name="note_hint">Write your note…</string><string name="labels">Labels (comma separated)</string>
+<string name="copy">Copy</string><string name="delete">Delete</string><string name="restore">Restore</string>
+<string name="delete_forever">Delete forever</string><string name="trash_info">Notes are kept here for 20 days</string>
+<string name="empty">Nothing here yet</string><string name="selected">selected</string><string name="copied">Copied</string><string name="no_title">Photo note</string>
+</resources>
