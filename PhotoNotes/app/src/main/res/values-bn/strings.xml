@@ -1,8 +1,0 @@
-<resources>
-<string name="app_name">ফটো নোটস</string><string name="search">নোট বা লেবেল খুঁজুন</string>
-<string name="all">সব</string><string name="trash">ট্র্যাশ</string><string name="add_photo">ছবি যোগ করুন</string>
-<string name="note_hint">নোট লিখুন…</string><string name="labels">লেবেল (কমা দিয়ে আলাদা করুন)</string>
-<string name="copy">কপি</string><string name="delete">ডিলিট</string><string name="restore">ফিরিয়ে আনুন</string>
-<string name="delete_forever">চিরতরে ডিলিট</string><string name="trash_info">নোট এখানে ২০ দিন থাকবে</string>
-<string name="empty">এখানে কিছু নেই</string><string name="selected">টি নির্বাচিত</string><string name="copied">কপি হয়েছে</string><string name="no_title">ছবির নোট</string>
-</resources>
