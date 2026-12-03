@@ -9,6 +9,12 @@ jobs:
         with: { distribution: temurin, java-version: 17 }
       - uses: gradle/actions/setup-gradle@v3
         with: { gradle-version: "8.7" }
-      - run: gradle assembleDebug
+      - name: Unzip and build
+        run: |
+          unzip -q PhotoNotes.zip -d src
+          cd "$(dirname "$(find src -name settings.gradle.kts | head -1)")"
+          gradle assembleDebug
+          mkdir -p "$GITHUB_WORKSPACE/out"
+          cp app/build/outputs/apk/debug/*.apk "$GITHUB_WORKSPACE/out/"
       - uses: actions/upload-artifact@v4
-        with: { name: PhotoNotes-apk, path: app/build/outputs/apk/debug/*.apk }
+        with: { name: PhotoNotes-apk, path: out/*.apk }
